@@ -25,3 +25,5 @@
     48.0
 
 Второй клон нужен для проверки синхронизации.
+
+![CI](https://github.com/flsmoon/git-lab/actions/workflows/ci.yml/badge.svg)
