@@ -18,3 +18,6 @@ class ConverterTest(unittest.TestCase):
 
     def test_pearl_to_star_dust(self):
         self.assertEqual(converter.convert(1, "PRL", "STR"), 48)
+
+    def test_moon_candy_to_crowns(self):
+        self.assertEqual(converter.to_crowns(10, "MNL"), 5)
