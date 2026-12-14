@@ -23,3 +23,5 @@
     >>> import converter
     >>> converter.convert(1, "PRL", "STR")
     48.0
+
+Второй клон нужен для проверки синхронизации.
