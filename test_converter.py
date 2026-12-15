@@ -21,3 +21,6 @@ class ConverterTest(unittest.TestCase):
 
     def test_moon_candy_to_crowns(self):
         self.assertEqual(converter.to_crowns(10, "MNL"), 5)
+
+    def test_crowns_to_moon_candy(self):
+        self.assertEqual(converter.from_crowns(3, "MNL"), 6)
